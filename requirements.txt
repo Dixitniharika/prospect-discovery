@@ -1,0 +1,11 @@
+# Pinned for reproducible, auditable builds (`pip-audit -r requirements.txt` clean at time of pinning)
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+httpx==0.29.0
+beautifulsoup4==4.15.0
+phonenumbers==9.0.44
+email-validator==2.4.0
+rapidfuzz==3.14.6
+truststore==0.10.5

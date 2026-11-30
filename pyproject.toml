@@ -1,0 +1,18 @@
+[project]
+name = "ai-prospect-discovery"
+version = "2.0.0"
+description = "AI-powered multi-platform prospect discovery API (FastAPI)"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "ASYNC"]
+ignore = ["B008", "UP007", "E741"]  # B008: FastAPI Depends() defaults are idiomatic
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"
